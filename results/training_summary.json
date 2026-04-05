@@ -1,0 +1,28 @@
+{
+  "best_epoch": 2,
+  "best_val_loss": 0.46270090341567993,
+  "data_config": {
+    "data_dir": "/Users/zaladhruvrajsinh/Desktop/GSOC/ml4sci-evaluation/data",
+    "image_size": 64,
+    "num_test": 200,
+    "num_train": 1000,
+    "num_val": 200,
+    "seed": 42
+  },
+  "epochs_ran": 3,
+  "model_config": {
+    "class_names": [
+      "no_lens",
+      "lens"
+    ],
+    "dropout": 0.35
+  },
+  "training_config": {
+    "batch_size": 32,
+    "device": "cpu",
+    "epochs": 3,
+    "learning_rate": 0.001,
+    "seed": 42,
+    "weight_decay": 0.0001
+  }
+}
