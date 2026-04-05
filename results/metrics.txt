@@ -1,7 +1,10 @@
 ML4SCI GSoC 2026 Evaluation Metrics
 ====================================
-Accuracy : 1.0000
-Precision: 1.0000
-Recall   : 1.0000
-F1-Score : 1.0000
-ROC-AUC  : 1.0000
+Accuracy          : 0.8150
+Balanced Accuracy : 0.8150
+Precision         : 1.0000
+Recall            : 0.6300
+Specificity       : 1.0000
+F1-Score          : 0.7730
+ROC-AUC           : 0.9826
+PR-AUC            : 0.9835
